@@ -5,7 +5,7 @@
 
 .heading.numbered{display:flex;align-items:baseline;gap:2mm}.outlineMarker{flex:none}.outlineText{min-width:0;flex:1;overflow-wrap:anywhere;white-space:pre-wrap}
 
-/* v0.4.0: identical heading rendering in measurement, preview and print. */
+/* v0.4.1: identical heading rendering in measurement, preview and print. */
 .paper .styledHeading,.styleSample .styledHeading{display:flex;align-items:stretch;line-height:1.4;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:0;print-color-adjust:exact;-webkit-print-color-adjust:exact;min-width:0}
 .styledHeading .outlineMarker{flex:0 0 7mm;text-align:right;white-space:nowrap;min-width:max-content}
 .styledHeading .outlineText{display:block;flex:1;min-width:0;overflow-wrap:anywhere}
